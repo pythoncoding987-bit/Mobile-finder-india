@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Smartphone, Upload, Trash2, FileText, CheckCircle2, MapPin } from 'lucide-react';
 import { supabase, type DeviceRecord, getSignedBillUrl } from './supabase';
-import { useAuth } from './lib/auth';
-import { useLang } from './lib/i18n';
+import { useAuth } from './auth';
+import { useLang } from './i18n';
 const Button = ({ children, ...p }: any) => <button {...p}>{children}</button>;
 const Card = ({ children, ...p }: any) => <div {...p}>{children}</div>;
 const Input = ({ label, ...p }: any) => <label>{label}<input {...p} /></label>;
