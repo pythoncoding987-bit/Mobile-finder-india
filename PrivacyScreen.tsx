@@ -3,7 +3,11 @@ import { ShieldCheck, ShieldOff, Trash2 } from 'lucide-react';
 import { supabase } from './supabase';
 import { useAuth } from './auth';
 import { useLang } from './i18n';
-import { Button, Card, SectionTitle, Alert, Spinner } from './components/ui';
+const Button = ({ children, ...p }: any) => <button {...p}>{children}</button>;
+const Card = ({ children, ...p }: any) => <div {...p}>{children}</div>;
+const SectionTitle = ({ children, ...p }: any) => <h2 {...p}>{children}</h2>;
+const Alert = ({ children }: any) => <div>{children}</div>;
+const Spinner = () => <div>Loading...</div>;
 
 export function PrivacyScreen() {
   const { t } = useLang();
