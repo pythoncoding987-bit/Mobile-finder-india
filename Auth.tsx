@@ -3,7 +3,20 @@ import { Eye, EyeOff, Smartphone, ShieldCheck } from 'lucide-react';
 import { supabase } from './supabase';
 import { useLang } from './i18n';
 const Button = ({ children, ...p }: any) => <button {...p}>{children}</button>;
-const Input = ({ label, ...p }: any) => <label>{label}<input {...p} /></label>;
+const Input = ({ label, onChange, className = '', ...p }: any) => (
+  <label className="block">
+    {label && <span className="mb-1.5 block text-sm font-medium text-slate-300">{label}</span>}
+    <input
+      {...p}
+      onChange={(e) => {
+        if (!onChange) return;
+        if (typeof e === 'string') onChange(e);
+        else onChange(e.target.value);
+      }}
+      className={`w-full rounded-xl border border-slate-700 bg-slate-950/60 px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition-colors focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 ${className}`}
+    />
+  </label>
+);
 const Alert = ({ children }: any) => <div>{children}</div>;
 
 export function LoginScreen({ onResetPassword }: { onResetPassword: () => void }) {
