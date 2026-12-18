@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { Search, Smartphone, MapPin, WifiOff, Clock, ExternalLink } from 'lucide-react';
-import { supabase, searchDevice, type SearchDeviceResult } from '@/lib/supabase';
-import { useLang } from '@/lib/i18n';
-import { Button, Card, Input, Alert, Badge, formatDate } from '@/components/ui';
+import { supabase, searchDevice, type SearchDeviceResult } from './supabase';
+import { useLang } from './i18n';
+import { Button, Card, Input, Alert, Badge, formatDate } from './components/ui';
 
 type Mode = 'mobile' | 'imei';
 
