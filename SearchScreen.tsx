@@ -2,7 +2,12 @@ import { useState } from 'react';
 import { Search, Smartphone, MapPin, WifiOff, Clock, ExternalLink } from 'lucide-react';
 import { supabase, searchDevice, type SearchDeviceResult } from './supabase';
 import { useLang } from './i18n';
-import { Button, Card, Input, Alert, Badge, formatDate } from './components/ui';
+const Button = ({ children, ...p }: any) => <button {...p}>{children}</button>;
+const Card = ({ children, ...p }: any) => <div {...p}>{children}</div>;
+const Input = ({ label, ...p }: any) => <label>{label}<input {...p} /></label>;
+const Alert = ({ children }: any) => <div>{children}</div>;
+const Badge = ({ children, ...p }: any) => <span {...p}>{children}</span>;
+const formatDate = (d: any) => String(d ?? '');
 
 type Mode = 'mobile' | 'imei';
 
