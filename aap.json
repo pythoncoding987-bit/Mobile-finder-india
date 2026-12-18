@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Mobile Finder India",
+    "slug": "mobile-finder-india",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.mobilefinderindia.mobilefinderindia"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "37cfe089-b974-4dde-85fe-1b4aa6e1d9b3"
+      }
+    }
+  }
+}
