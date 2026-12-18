@@ -1,6 +1,6 @@
 import { useEffect, useState, createContext, useContext } from 'react';
 import type { ReactNode } from 'react';
-import { supabase } from '@/lib/supabase';
+import { supabase } from './supabase';
 import type { Session, User } from '@supabase/supabase-js';
 
 interface AuthState {
