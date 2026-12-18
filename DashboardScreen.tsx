@@ -3,10 +3,10 @@ import { Search, Smartphone, ShieldCheck, Settings, MapPin, Wifi, WifiOff, Smart
 import { supabase, type DeviceRecord } from './supabase';
 import { useAuth } from './auth';
 import { useLang } from './i18n';
-[12/18, 2:57 PM] Vidhan: const Card = ({ children, ...p }: any) => <div {...p}>{children}</div>;
-[12/18, 2:57 PM] Vidhan: const SectionTitle = ({ children, ...p }: any) => <h2 {...p}>{children}</h2>;
-[12/18, 2:58 PM] Vidhan: const Badge = ({ children, ...p }: any) => <span {...p}>{children}</span>;
-[12/18, 2:58 PM] Vidhan: const Spinner = () => <div>Loading...</div>;
+const Card = ({ children, ...p }: any) => <div {...p}>{children}</div>;
+const SectionTitle = ({ children, ...p }: any) => <h2 {...p}>{children}</h2>;
+const Badge = ({ children, ...p }: any) => <span {...p}>{children}</span>;
+const Spinner = () => <div>Loading...</div>;
 
 export function DashboardScreen({ onGo }: { onGo: (tab: 'search' | 'register' | 'privacy' | 'account') => void }) {
   const { t } = useLang();
