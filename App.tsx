@@ -3,13 +3,13 @@ import { Home, Search, Smartphone, ShieldCheck, Languages } from 'lucide-react';
 import { AuthProvider, useAuth } from './auth';
 import { LangContext, makeT, type Lang } from './i18n';
 import { supabase } from './supabase';
-import { Spinner } from '@/components/ui';
-import { LoginScreen, SignupScreen, ResetPasswordScreen } from '@/screens/Auth';
-import { DashboardScreen } from '@/screens/DashboardScreen';
-import { SearchScreen } from '@/screens/SearchScreen';
-import { RegisterScreen } from '@/screens/RegisterScreen';
-import { PrivacyScreen } from '@/screens/PrivacyScreen';
-import { AccountScreen } from '@/screens/AccountScreen';
+function Spinner() { return <div className="p-4 text-center">Loading...</div>; }
+import { LoginScreen, SignupScreen, ResetPasswordScreen } from './Auth';
+import { DashboardScreen } from './DashboardScreen';
+import { SearchScreen } from './SearchScreen';
+import { RegisterScreen } from './RegisterScreen';
+import { PrivacyScreen } from './PrivacyScreen';
+import { AccountScreen } from './AccountScreen';
 
 type Tab = 'home' | 'search' | 'register' | 'privacy' | 'account';
 type AuthView = 'login' | 'signup' | 'reset';
