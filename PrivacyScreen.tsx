@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react';
 import { ShieldCheck, ShieldOff, Trash2 } from 'lucide-react';
-import { supabase } from '@/lib/supabase';
-import { useAuth } from '@/lib/auth';
-import { useLang } from '@/lib/i18n';
-import { Button, Card, SectionTitle, Alert, Spinner } from '@/components/ui';
+import { supabase } from './supabase';
+import { useAuth } from './auth';
+import { useLang } from './i18n';
+import { Button, Card, SectionTitle, Alert, Spinner } from './components/ui';
 
 export function PrivacyScreen() {
   const { t } = useLang();
