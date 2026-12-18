@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Home, Search, Smartphone, ShieldCheck, Languages } from 'lucide-react';
 import { AuthProvider, useAuth } from './auth';
 import { LangContext, makeT, type Lang } from './i18n';
-import { supabase } from '@/lib/supabase';
+import { supabase } from './supabase';
 import { Spinner } from '@/components/ui';
 import { LoginScreen, SignupScreen, ResetPasswordScreen } from '@/screens/Auth';
 import { DashboardScreen } from '@/screens/DashboardScreen';
