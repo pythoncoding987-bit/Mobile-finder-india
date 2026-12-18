@@ -1,9 +1,13 @@
 import { useEffect, useState } from 'react';
 import { LogOut, Mail, Phone, User } from 'lucide-react';
-import { supabase } from '@/lib/supabase';
-import { useAuth } from '@/lib/auth';
-import { useLang } from '@/lib/i18n';
-import { Button, Card, Input, Alert, SectionTitle } from '@/components/ui';
+import { supabase } from './supabase';
+import { useAuth } from './auth';
+import { useLang } from './i18n';
+ const Button = ({ children, ...p }: any) => <button {...p}>{children}</button>;
+const Card = ({ children, ...p }: any) => <div {...p}>{children}</div>;
+const Input = ({ label, ...p }: any) => <label>{label}<input {...p} /></label>;
+const Alert = ({ children }: any) => <div>{children}</div>;
+const SectionTitle = ({ children, ...p }: any) => <h2 {...p}>{children}</h2>;
 
 interface Profile {
   full_name: string;
