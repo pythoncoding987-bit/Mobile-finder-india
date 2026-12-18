@@ -1,9 +1,16 @@
 import { useEffect, useState } from 'react';
 import { Smartphone, Upload, Trash2, FileText, CheckCircle2, MapPin } from 'lucide-react';
-import { supabase, type DeviceRecord, getSignedBillUrl } from '@/lib/supabase';
-import { useAuth } from '@/lib/auth';
-import { useLang } from '@/lib/i18n';
-import { Button, Card, Input, Alert, Badge, SectionTitle, Spinner, formatDate } from '@/components/ui';
+import { supabase, type DeviceRecord, getSignedBillUrl } from './supabase';
+import { useAuth } from './lib/auth';
+import { useLang } from './lib/i18n';
+const Button = ({ children, ...p }: any) => <button {...p}>{children}</button>;
+const Card = ({ children, ...p }: any) => <div {...p}>{children}</div>;
+const Input = ({ label, ...p }: any) => <label>{label}<input {...p} /></label>;
+const Alert = ({ children }: any) => <div>{children}</div>;
+const Badge = ({ children, ...p }: any) => <span {...p}>{children}</span>;
+const SectionTitle = ({ children, ...p }: any) => <h2 {...p}>{children}</h2>;
+const Spinner = () => <div>Loading...</div>;
+const formatDate = (d: any) => String(d ?? '');
 
 export function RegisterScreen() {
   const { t, lang } = useLang();
