@@ -1,8 +1,10 @@
 import { useState } from 'react';
 import { Eye, EyeOff, Smartphone, ShieldCheck } from 'lucide-react';
-import { supabase } from '@/lib/supabase';
-import { useLang } from '@/lib/i18n';
-import { Button, Input, Alert } from '@/components/ui';
+import { supabase } from './supabase';
+import { useLang } from './i18n';
+const Button = ({ children, ...p }: any) => <button {...p}>{children}</button>;
+const Input = ({ label, ...p }: any) => <label>{label}<input {...p} /></label>;
+const Alert = ({ children }: any) => <div>{children}</div>;
 
 export function LoginScreen({ onResetPassword }: { onResetPassword: () => void }) {
   const { t } = useLang();
